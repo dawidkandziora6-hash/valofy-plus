@@ -2,7 +2,7 @@
 
 Unofficial browser edition of the Valofy Desktop mod for Chrome and Edge.
 
-[Download Valofy+ (.zip)](../../raw/refs/heads/main/docs/valofy-plus.zip)
+[Download Valofy+ (.zip)](https://github.com/dawidkandziora6-hash/valofy-plus/releases/latest/download/valofy-plus.zip)
 
 Extract the ZIP, enable Developer mode in your browser’s extensions screen, choose **Load unpacked**, and select the folder with manifest.json. Refresh https://app.valofy.win/.
 
