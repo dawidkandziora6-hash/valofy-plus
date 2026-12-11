@@ -1,0 +1,12 @@
+{
+  "manifest_version": 3,
+  "name": "Valofy+",
+  "description": "Crosshair profiles, a live editor and a frame-rate overlay for Valofy.",
+  "version": "0.1.0",
+  "action": { "default_popup": "popup.html", "default_title": "Valofy+" },
+  "content_scripts": [{
+    "matches": ["https://app.valofy.win/*"],
+    "js": ["game.js"],
+    "run_at": "document_idle"
+  }]
+}
