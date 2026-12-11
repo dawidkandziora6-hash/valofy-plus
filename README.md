@@ -2,7 +2,7 @@
 
 Unofficial Valofy Desktop mod for Windows x64.
 
-[Download the Windows desktop edition (.7z, 1.37 GB)](https://github.com/dawidkandziora6-hash/valofy-plus/releases/download/v0.2.0/ValofyPlus-Windows-x64-0.2.0.7z)
+[Download the Windows desktop edition (.7z, 1.37 GB)](https://github.com/dawidkandziora6-hash/valofy-plus/releases/download/v0.2.1/ValofyPlus-Windows-x64-0.2.1.7z)
 
 Extract the whole archive and launch **ValofyDesktop.exe**. Press **F4** for the collection, **F9** for stats and **F10** for settings. The client loads the online game.
 
