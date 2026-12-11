@@ -1,28 +1,15 @@
-# Valofy+
+# Valofy+ für Windows
 
-Unofficial Valofy Desktop mod for Windows x64.
+[**Vollständigen Desktop-Mod herunterladen (Windows x64, 1,37 GB)**](https://github.com/dawidkandziora6-hash/valofy-plus/releases/latest/download/ValofyPlus-Windows-x64.exe)
 
-[Download the Windows desktop edition (.7z, 1.37 GB)](https://github.com/dawidkandziora6-hash/valofy-plus/releases/download/v0.2.1/ValofyPlus-Windows-x64-0.2.1.7z)
+1. Öffne **ValofyPlus-Windows-x64.exe**, wähle einen eigenen Ordner für Valofy+ und klicke auf **Extract**.
+2. Öffne den gewählten Ordner und starte **ValofyDesktop.exe**. Lass den Ordner **resources** neben der EXE. Das Spiel benötigt Internet.
+3. Drücke im Spielfenster **F4** für die Messer- und Buddy-Sammlung, **F10** für die Mod-Einstellungen und **F9** für die FPS-Anzeige.
 
-Extract the whole archive and launch **ValofyDesktop.exe**. Press **F4** for the collection, **F9** for stats and **F10** for settings. The client loads the online game.
+Zum Teilen im Stream: [Downloadseite](https://dawidkandziora6-hash.github.io/valofy-plus/).
 
-## Browser edition
+**Code → Download ZIP** enthält die Repository-Dateien. Das vollständige Spielpaket mit der Desktop-EXE, den lokalen Modellen, Sounds und Spiel-Patches bekommst du über den Windows-Download oben.
 
-[Download Valofy+ (.zip)](https://github.com/dawidkandziora6-hash/valofy-plus/releases/latest/download/valofy-plus.zip)
+## English
 
-Extract the ZIP, enable Developer mode in your browser’s extensions screen, choose **Load unpacked**, and select the folder with manifest.json. Refresh https://app.valofy.win/.
-
-- **F3** opens the crosshair editor with live preview, profiles, and code import/export.
-- **F9** toggles the frame-rate overlay.
-- The extension toolbar popup provides both controls.
-
-The browser edition currently includes the crosshair and FPS modules. Desktop-only game patches, local knife models and Electron settings are outside this release.
-
-## Packaging
-
-From the repository root in PowerShell, run:
-
-    Compress-Archive -Path extension/* -DestinationPath docs/valofy-plus.zip -Force
-
-Publish GitHub Pages from main, folder /docs.
-
+[Download the full Windows desktop mod](https://github.com/dawidkandziora6-hash/valofy-plus/releases/latest/download/ValofyPlus-Windows-x64.exe). Open the downloaded file, extract it to a dedicated folder, and run **ValofyDesktop.exe** inside that folder. Press **F4** to open Collection and **F10** for mod settings.
